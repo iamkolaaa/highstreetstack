@@ -1,10 +1,12 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-GB" class="hss">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>High Street Stack · Web developer and solutions architect, Milton Keynes</title>
-<meta name="description" content="Kola Salau builds websites, booking systems, payments and automations for small businesses, including AI steps where they save time. Based in Milton Keynes.">
+<title>High Street Stack · Websites, bookings and payments for small businesses, Milton Keynes</title>
+<meta name="description" content="High Street Stack builds websites, booking systems, payments and automations for small businesses still running on WhatsApp and paper. Based in Milton Keynes.">
+<link rel="canonical" href="https://highstreetstack.com/">
+<meta name="theme-color" content="#0F1512">
 <meta property="og:title" content="High Street Stack">
 <meta property="og:description" content="Websites, bookings, payments and automation for businesses still running on WhatsApp and paper.">
 <meta property="og:url" content="https://highstreetstack.com">
@@ -18,165 +20,604 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>try{var t=localStorage.getItem('hss-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script>(function(){var d=document.documentElement;d.classList.add('has-js');if('IntersectionObserver' in window&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))d.classList.add('js');setTimeout(function(){if(!window.__hssUI)d.classList.remove('js','has-js')},3000)})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <link rel="stylesheet" href="styles.css">
+<!-- FAQ-JSONLD:START (generated from the visible FAQ by scripts/faq-jsonld.mjs) -->
+<script type="application/ld+json" data-faq-jsonld>
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How much does it cost?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "There are two plans. A one-off build is from £1,500. Build plus care plan is up to £500 to start, then £150 a month. The exact price depends on what you need, and we agree it in writing before any work starts."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long does it take?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Usually two to three weeks for a site with bookings. Bigger systems take longer, and we tell you how long before you commit. You try a working demo first."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who owns the site?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You do, on both plans. The domain, the data and the accounts are in your name."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does the monthly plan cover?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Hosting, fixes, troubleshooting, and new pages and bigger changes when you ask for them. You also get tools to change prices, products and small content yourself."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I cancel the monthly plan?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The care plan is paid monthly. The notice period is written in your agreement before you start, so there are no surprises. If you stop, your domain, data and accounts stay in your name."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I edit things myself?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. On the care plan you get tools to change prices, products and small content without calling us. On a one-off build, tell us at the start what you want to change yourself and we include it in the quote."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you guarantee Google rankings?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Nobody can honestly promise where Google will place you. What we do commit to is a site that loads fast, works properly on phones, has clear page titles and descriptions for local searches, and is submitted to Google so it can be found."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do your prices include VAT?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Prices shown exclude VAT if applicable. Your quote shows the full amount you will pay before you agree to anything."
+   }
+  }
+ ]
+}
+</script>
+<!-- FAQ-JSONLD:END -->
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <p class="brand"><img class="brand-mark" src="assets/logo.png" width="40" height="40" alt=""><span class="brand-text"><strong>High Street Stack</strong><span class="tag">Web developer, Milton Keynes</span></span></p>
-    <nav class="nav" aria-label="Main"><a href="#work">Work</a><a href="#automation">Automation</a><a href="#approach">Approach</a><a href="#contact">Contact</a><a href="/call/">Book a call</a></nav>
-    <button type="button" class="theme" id="theme-toggle" aria-label="Switch to dark theme">
-      <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
-      <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
-    </button>
-  </header>
+<a class="skip" href="#main">Skip to content</a>
 
-  <section class="hero" aria-labelledby="h1">
-    <div class="hero-text">
-      <h1 id="h1">Websites and systems for businesses still running on WhatsApp and paper.</h1>
-      <p class="hero-tagline">Built for today. Ready for tomorrow.</p>
-      <p class="lede">I'm Kola, a developer in Milton Keynes. I work out how your business runs today, then build the website, bookings, payments and automations around it. Most of what I build costs nothing a month to run, and it sits in accounts you own.</p>
-      <p class="cta"><a class="btn" href="#contact">Start a project</a><a class="textlink" href="/call/">Book a free 20-minute call</a><a class="textlink" href="#work">See the work</a></p>
-      <ul class="chips"><li>Websites and web apps</li><li>Bookings and payments</li><li>AI and automation</li><li>Systems you own</li></ul>
+<header class="pill-nav" id="top">
+  <a class="pn-brand" href="/" aria-label="High Street Stack home"><img src="assets/logo.png" width="32" height="32" alt=""><strong>High Street Stack</strong></a>
+  <button type="button" class="pn-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu"><span class="sr-only">Menu</span><span class="pn-bars" aria-hidden="true"></span></button>
+  <nav class="pn-menu" id="nav-menu" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="#approach">Approach</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a class="pn-cta" href="/call/"><span class="tile" aria-hidden="true"></span>Book a call</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- 2. Hero -->
+<section class="hero grain" aria-labelledby="h1">
+  <div class="container hero-text">
+    <p class="eyebrow eyebrow--dark"><span class="live" aria-hidden="true"></span>Web developer · Milton Keynes</p>
+    <h1 id="h1">Websites and systems for businesses still running on WhatsApp and paper.</h1>
+    <p class="hero-tagline">Built for today. Ready for tomorrow.</p>
+    <p class="hero-lede">We work out how your shop, garage, café or club runs today. Then we build the website, bookings and payments around it. You deal with Kola, the person who builds it.</p>
+    <p class="hero-cta">
+      <a class="cta-btn cta-btn--light" href="#contact"><span class="tile" aria-hidden="true"></span>Start a project</a>
+      <a class="ghost-btn" href="/call/">Book a free 20-minute call</a>
+    </p>
+  </div>
+  <div class="hero-vis" aria-hidden="true">
+    <div class="container hv-stage">
+      <div class="browser hv-browser">
+        <div class="b-bar"><i></i><i></i><i></i><span>cornerbarbers.example/book</span></div>
+        <div class="b-body bk">
+          <div class="bk-side">
+            <b>Corner Barbers</b>
+            <span class="bk-chip on">Skin fade · £22</span>
+            <span class="bk-chip">Cut and beard · £28</span>
+            <span class="bk-chip">Kids cut · £14</span>
+          </div>
+          <div class="bk-main">
+            <small>Saturday</small>
+            <div class="bk-slots"><span>10:00</span><span>11:30</span><span class="x">12:00</span><span>1:15</span><span class="pick">2:00</span><span>3:30</span><span class="x">4:00</span><span>4:45</span></div>
+            <div class="bk-pay"><span>Deposit £5</span><em>Pay and book</em></div>
+          </div>
+        </div>
+      </div>
+      <div class="phone hv-phone">
+        <div class="ph-top"><span class="ph-av">CB</span><span><b>Corner Barbers</b><small>online</small></span></div>
+        <div class="ph-chat">
+          <p class="bub in a1">Hi, can I get a cut Saturday at 2 with Nathan?</p>
+          <p class="bub out a2">Saturday 2:00pm with Nathan is free. Tap to hold it with a £5 deposit.</p>
+          <p class="bub in a3">Done, paid.</p>
+          <div class="ph-booked a4"><span class="tickdot"></span><span><b>Booked</b><small>Sat 2:00pm · Nathan · deposit paid</small></span></div>
+        </div>
+      </div>
+      <div class="toast hv-toast"><span class="live"></span><span><b>New booking</b><small>Saturday 2:00pm · £5 paid · in the diary</small></span></div>
+      <p class="hv-note">Example screens</p>
     </div>
-    <div class="hero-stack" aria-hidden="true">
-      <div class="frame hs hs-back"><div class="bar"><i></i><i></i><i></i><span>highstreetstack.com/realestatewithmo</span></div><img src="assets/work/realestatewithmo.webp" width="1200" height="600" alt="" loading="eager"></div>
-      <div class="frame hs hs-mid"><div class="bar"><i></i><i></i><i></i><span>highstreetstack.com/mozamaas</span></div><img src="assets/work/mozamaas.webp" width="1200" height="600" alt="" loading="eager"></div>
-      <div class="frame hs hs-front"><div class="bar"><i></i><i></i><i></i><span>nlbuk.com</span></div><img src="assets/work/nlb.webp" width="1200" height="600" alt="" loading="eager" fetchpriority="high"></div>
+  </div>
+</section>
+
+<!-- 3. Problem bento -->
+<section class="sec" aria-labelledby="prob-h">
+  <div class="container">
+    <div class="head reveal">
+      <p class="eyebrow">Where the money leaks</p>
+      <h2 id="prob-h">Good at the job. Hard to book.</h2>
+      <p class="sub">Most small businesses lose customers before anyone speaks to them. These are the four places it usually happens.</p>
     </div>
-  </section>
+    <div class="bento">
+      <article class="card bento-card b1 reveal">
+        <span class="ico ico-clock" aria-hidden="true"></span>
+        <h3>The website is out of date</h3>
+        <p>Old prices, last year's opening hours, photos from before the refit. People see it and wonder if you are still open.</p>
+      </article>
+      <article class="card bento-card b2 reveal">
+        <span class="ico ico-card" aria-hidden="true"></span>
+        <h3>Nobody can book or pay online</h3>
+        <p>Customers want a slot at 11pm on a Sunday. If the only way is to ring on Monday, some of them never do.</p>
+      </article>
+      <div class="bento-mid grain reveal" aria-hidden="true">
+        <div class="mock-form">
+          <p class="mf-title">Book a visit</p>
+          <p class="mf-f">Name<span class="mf-in"><span class="type t1">Sam Okafor</span></span></p>
+          <p class="mf-f">What for<span class="mf-in"><span class="type t2">MOT and service</span></span></p>
+          <p class="mf-f">When<span class="mf-in"><span class="type t3">Thursday, 8:30am</span></span></p>
+          <span class="mf-btn">Send</span>
+        </div>
+        <div class="toast mf-toast"><span class="live"></span><span><b>Enquiry received</b><small>Saved, and sent to your phone</small></span></div>
+      </div>
+      <article class="card bento-card b3 reveal">
+        <span class="ico ico-pin" aria-hidden="true"></span>
+        <h3>Invisible on Google nearby</h3>
+        <p>Someone two streets away searches for what you do. A competitor with a tidier listing gets the call.</p>
+      </article>
+      <article class="card bento-card b4 reveal">
+        <span class="ico ico-chat" aria-hidden="true"></span>
+        <h3>Enquiries lost in WhatsApp</h3>
+        <p>Bookings, questions and "are you free Friday?" all land in one chat. One busy afternoon and a message is gone.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-  <section class="section" aria-labelledby="steps-h">
-    <h2 id="steps-h" class="sr-only">How a project runs</h2>
-    <ol class="steps">
-      <li><span class="num">1</span><strong>A conversation</strong><p>How you take bookings, payments and paperwork today, and where it goes wrong.</p></li>
-      <li><span class="num">2</span><strong>A working demo</strong><p>Built with your prices, photos and opening hours, so you can try it before you decide.</p></li>
-      <li><span class="num">3</span><strong>Build and launch</strong><p>Usually two to three weeks for a site with bookings.</p></li>
-      <li><span class="num">4</span><strong>Handover</strong><p>Your domain, your data, your accounts. I remove my access in writing.</p></li>
-    </ol>
-  </section>
+<!-- 4. What we build -->
+<section class="sec sec--tight" id="services" aria-labelledby="svc-h">
+  <div class="container">
+    <div class="head reveal">
+      <p class="eyebrow">What we build</p>
+      <h2 id="svc-h">One job at a time, or the whole stack.</h2>
+      <p class="sub">Start with the thing that hurts most. The rest can be added later without starting again.</p>
+    </div>
 
-  <section class="section" id="work" aria-labelledby="work-h">
-    <div class="sh"><h2 id="work-h">Work</h2><p class="note">Green dot: the site answered this morning's check</p></div>
-
-    <article class="case" data-project="nlb">
-      <div class="shot frame"><div class="bar"><i></i><i></i><i></i><span>nlbuk.com</span></div><img src="assets/work/nlb.webp" width="1200" height="600" alt="Nobody Left Behind club site" loading="lazy"></div>
-      <div class="info">
-        <p class="status"><span class="dot"></span>Live since August 2026</p>
-        <h3>Nobody Left Behind</h3>
-        <p class="who">Community run club, Milton Keynes.</p>
-        <p><strong>The problem.</strong> Sign-ups, event tickets and the weekly timetable were spread across Instagram posts and messages.</p>
-        <p><strong>What I built.</strong> Club website, member registration, paid event tickets and an events calendar that feeds the founder's Google Calendar.</p>
-        <p class="stack">React, Supabase, Stripe, Apps Script</p>
-        <a class="textlink" href="https://nlbuk.com" rel="noopener" target="_blank">nlbuk.com</a>
+    <article class="svc svc--mint reveal">
+      <div class="svc-text">
+        <p class="svc-no">01 · Websites</p>
+        <h3>A website that answers the questions people ring to ask</h3>
+        <p>Prices, opening hours, where to park, what you do and how to book. Fast on a phone, because that is where your customers are.</p>
+        <p class="svc-inc">What's included</p>
+        <ul class="ticks">
+          <li>Design built around your prices, photos and hours</li>
+          <li>Works properly on phones</li>
+          <li>Page titles and descriptions written for local search</li>
+          <li>Your domain, in your name</li>
+        </ul>
       </div>
-    </article>
-    <article class="case" data-project="mozamaas">
-      <div class="shot frame"><div class="bar"><i></i><i></i><i></i><span>highstreetstack.com/mozamaas</span></div><img src="assets/work/mozamaas.webp" width="1200" height="600" alt="Moza Maas pre-order site" loading="lazy"></div>
-      <div class="info">
-        <p class="status"><span class="dot"></span>Live</p>
-        <h3>Moza Maas pre-orders</h3>
-        <p class="who">YO! Sushi and Panku kiosks in Lancashire. My own franchise company.</p>
-        <p><strong>The problem.</strong> Customers could only buy what was on the shelf that day, and offices had no way to order for a team.</p>
-        <p><strong>What I built.</strong> Full menu with photos and allergens, pre-orders for collection, a workplace ordering page, discount codes, card payment up front and a kitchen screen that shows staff what to make.</p>
-        <p class="stack">Static site, Supabase Edge Functions, Stripe</p>
-        <a class="textlink" href="https://highstreetstack.com/mozamaas/" rel="noopener" target="_blank">highstreetstack.com/mozamaas</a>
-      </div>
-    </article>
-    <article class="case" data-project="vowandverse">
-      <div class="shot frame"><div class="bar"><i></i><i></i><i></i><span>vowandverse.app</span></div><img src="assets/work/vowandverse.webp" width="1200" height="600" alt="Vow and Verse marriage book site" loading="lazy"></div>
-      <div class="info">
-        <p class="status"><span class="dot"></span>Live</p>
-        <h3>Vow and Verse</h3>
-        <p class="who">Personalised marriage books, printed and bound.</p>
-        <p><strong>The problem.</strong> Ordering a one-off printed book usually means emailing a designer back and forth over wording, cover and proofs.</p>
-        <p><strong>What I built.</strong> A site where a couple write their vows, pick the scripture or tradition that guides them, design a cloth cover with patterns, foil and the names on the spine, preview the whole book free, then pay and order the printed copy.</p>
-        <p class="stack">Framer, Stripe</p>
-        <a class="textlink" href="https://vowandverse.app/" rel="noopener" target="_blank">vowandverse.app</a>
-      </div>
-    </article>
-    <article class="case" data-project="cranecheck">
-      <div class="shot frame"><div class="bar"><i></i><i></i><i></i><span>highstreetstack.com/cranecheck</span></div><img src="assets/work/cranecheck.webp" width="1200" height="600" alt="CraneCheck crane inspection app" loading="lazy"></div>
-      <div class="info">
-        <p class="status"><span class="dot"></span>On trial</p>
-        <h3>CraneCheck</h3>
-        <p class="who">Bennetts Cranes. On trial on a tower crane in Oxford.</p>
-        <p><strong>The problem.</strong> Daily crane inspections and drivers' timesheets were paper forms that had to be signed, collected and typed up.</p>
-        <p><strong>What I built.</strong> A phone app for drivers, defect alerts to the office with photos, timesheets the site agent approves from an email link, and a PDF of every record filed in Drive for inspectors.</p>
-        <p class="stack">Installable web app, Google Apps Script, Sheets, Drive</p>
-        <a class="textlink" href="https://highstreetstack.com/cranecheck/tour.html" rel="noopener" target="_blank">Take the five-minute tour</a>
-      </div>
-    </article>
-    <article class="case" data-project="realestatewithmo">
-      <div class="shot frame"><div class="bar"><i></i><i></i><i></i><span>highstreetstack.com/realestatewithmo</span></div><img src="assets/work/realestatewithmo.webp" width="1200" height="600" alt="Real Estate with Mo listings site" loading="lazy"></div>
-      <div class="info">
-        <p class="status"><span class="dot"></span>Preview</p>
-        <h3>Real Estate with Mo</h3>
-        <p class="who">Property broker in Lagos. Shortlets, land and homes.</p>
-        <p><strong>The problem.</strong> Every listing, question and booking went through one WhatsApp number.</p>
-        <p><strong>What I built.</strong> Listings with photos and a map, a booking calendar for each shortlet, an admin page where Mo adds properties, and share links: one link with her top pick plus a few alternatives for each client.</p>
-        <p class="stack">Static site, Google Apps Script, Sheets, Drive</p>
-        <a class="textlink" href="https://highstreetstack.com/realestatewithmo/" rel="noopener" target="_blank">Preview with sample listings</a>
-      </div>
-    </article>
-    <article class="case" data-project="clone">
-      <div class="shot phone-panel"><div class="phone"><img src="assets/work/clone.webp" width="390" height="780" alt="Clone Capture on a phone" loading="lazy"></div></div>
-      <div class="info">
-        <p class="status"><span class="dot"></span>Own product</p>
-        <h3>Clone Capture</h3>
-        <p class="who">Full-body scanning in the phone browser.</p>
-        <p><strong>The problem.</strong> AI avatar and virtual try-on tools need clean photos of a person from every angle, and most people can't take them.</p>
-        <p><strong>What I built.</strong> The camera guides you through a 360° turn, checks each angle as it goes and exports a package those tools can read. Nothing leaves the phone.</p>
-        <p class="stack">Installable web app, on-device processing</p>
-        <a class="textlink" href="https://highstreetstack.com/clone/" rel="noopener" target="_blank">highstreetstack.com/clone</a>
+      <div class="svc-vis grain" aria-hidden="true">
+        <div class="browser">
+          <div class="b-bar"><i></i><i></i><i></i><span>yourbusiness.co.uk</span></div>
+          <div class="b-body site">
+            <div class="site-nav"><b>Patel Motors</b><span></span><span></span><span></span><em>Book</em></div>
+            <div class="site-hero"><strong>MOTs, servicing and repairs in Bletchley</strong><span class="ln w70"></span><span class="ln w50"></span><em>Book an MOT</em></div>
+            <div class="site-row"><div><b>Open today</b><small>8:00 to 5:30</small></div><div><b>MOT</b><small>£45</small></div><div><b>Find us</b><small>Parking at rear</small></div></div>
+          </div>
+        </div>
       </div>
     </article>
 
-    <div class="concept">
-      <h3>Concept builds</h3>
-      <p class="who">Built for local businesses I've pitched. Names left off until they sign; happy to demo either in person.</p>
+    <article class="svc svc--sand svc--flip reveal">
+      <div class="svc-text">
+        <p class="svc-no">02 · Booking and payments</p>
+        <h3>Customers book and pay while you are busy working</h3>
+        <p>A diary that takes bookings day and night, takes the deposit or the full price up front, and tells you about it straight away.</p>
+        <p class="svc-inc">What's included</p>
+        <ul class="ticks">
+          <li>Online booking that fits how you already work</li>
+          <li>Card payment through Stripe, in your own account</li>
+          <li>Confirmations and next-day reminders</li>
+          <li>A staff screen for the day's jobs</li>
+        </ul>
+      </div>
+      <div class="svc-vis grain" aria-hidden="true">
+        <div class="ui-card cal">
+          <p class="ui-h">Pick a time <small>Thursday</small></p>
+          <div class="cal-days"><span>Mon</span><span>Tue</span><span>Wed</span><span class="on">Thu</span><span>Fri</span><span>Sat</span></div>
+          <div class="cal-slots"><span>8:30</span><span class="x">9:15</span><span class="pick">10:00</span><span>11:30</span><span>1:00</span><span class="x">2:15</span></div>
+        </div>
+        <div class="ui-card pay"><span class="tickdot"></span><span><b>£25.00 deposit paid</b><small>Thu 10:00am · confirmation sent</small></span></div>
+      </div>
+    </article>
+
+    <article class="svc svc--ink reveal">
+      <div class="svc-text">
+        <p class="svc-no">03 · Member and customer apps</p>
+        <h3>An app for your regulars, without the app store</h3>
+        <p>Members sign up, buy tickets and check what's on. Staff see who has paid. It opens from a link and installs on a phone like any other app.</p>
+        <p class="svc-inc">What's included</p>
+        <ul class="ticks ticks--dark">
+          <li>Sign-up, log-in and member profiles</li>
+          <li>Tickets, memberships and paid events</li>
+          <li>An admin page for you and your team</li>
+          <li>Installs on a phone from the browser</li>
+        </ul>
+      </div>
+      <div class="svc-vis grain" aria-hidden="true">
+        <div class="phone phone--app"><div class="app-screen">
+          <div class="app-head"><span>Good morning</span><b>Your club</b></div>
+          <div class="app-card"><small>Member</small><b>Amara Bello</b><span class="app-badge">Active</span><span class="app-qr"></span></div>
+          <div class="app-row"><span><b>Saturday run</b><small>9:00am · Campbell Park</small></span><em>Going</em></div>
+          <div class="app-row"><span><b>Winter social</b><small>Ticket · £8</small></span><em class="alt">Buy</em></div>
+        </div></div>
+      </div>
+    </article>
+
+    <article class="svc svc--green svc--flip reveal" id="automation">
+      <div class="svc-text">
+        <p class="svc-no">04 · AI and automation</p>
+        <h3>For the jobs people forget to do</h3>
+        <p>Small businesses lose money on reminders nobody sent, enquiries nobody answered and numbers nobody looked at. We set up the automation that does those jobs, and add AI where it saves someone real time.</p>
+        <p class="svc-inc">What's included</p>
+        <ul class="ticks">
+          <li>Booking confirmations, next-day reminders and "you're due a visit" messages</li>
+          <li>Free-text requests like "tomorrow after work" turned into a real booking slot</li>
+          <li>Weekly sales and staffing reports sent to your phone on Monday morning</li>
+          <li>Photos of forms, receipts and paper records read into a spreadsheet</li>
+          <li>Enquiries sorted and a reply drafted for you to check and send</li>
+        </ul>
+        <ul class="chips2" aria-label="Tools we use"><li>n8n</li><li>Supabase</li><li>Google Apps Script</li><li>Stripe</li><li>WhatsApp links</li><li>Telegram bots</li><li>Claude and Gemini</li></ul>
+      </div>
+      <div class="svc-vis grain" aria-hidden="true">
+        <div class="flow">
+          <div class="ui-card flow-step f1"><small>Message in</small><b>"Can you fit me in tomorrow after work?"</b></div>
+          <span class="flow-arrow"></span>
+          <div class="ui-card flow-step f2"><small>Understood as</small><b>Tomorrow · 5:30pm · 30 minutes</b></div>
+          <span class="flow-arrow"></span>
+          <div class="ui-card flow-step f3 row"><span class="tickdot"></span><span><b>Slot held, reply drafted</b><small>You check it before it sends.</small></span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 5. Real work -->
+<section class="sec" id="work" aria-labelledby="work-h">
+  <div class="container">
+    <div class="head reveal">
+      <p class="eyebrow">Real work</p>
+      <h2 id="work-h">Built, launched and still running.</h2>
+      <p class="sub"><span class="dot dot--demo" aria-hidden="true"></span>Green dot: the site answered this morning's check.</p>
+    </div>
+
+    <div class="work-grid">
+      <article class="card work-card work-card--wide reveal" data-project="nlb">
+        <div class="shot"><div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>nlbuk.com</span></div><img src="assets/work/nlb.webp" width="1200" height="600" alt="Nobody Left Behind club site" loading="lazy"></div></div>
+        <div class="info">
+          <p class="status"><span class="dot"></span>Live since August 2026</p>
+          <h3>Nobody Left Behind</h3>
+          <p class="who">Community run club, Milton Keynes.</p>
+          <p><strong>The problem.</strong> Sign-ups, event tickets and the weekly timetable were spread across Instagram posts and messages.</p>
+          <p><strong>What we built.</strong> Club website, member registration, paid event tickets and an events calendar that feeds the founder's Google Calendar.</p>
+          <p class="stack">React, Supabase, Stripe, Apps Script</p>
+          <a class="arrow-link" href="https://nlbuk.com" rel="noopener" target="_blank">nlbuk.com</a>
+        </div>
+      </article>
+
+      <article class="card work-card reveal" data-project="mozamaas">
+        <div class="shot"><div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>highstreetstack.com/mozamaas</span></div><img src="assets/work/mozamaas.webp" width="1200" height="600" alt="Moza Maas pre-order site" loading="lazy"></div></div>
+        <div class="info">
+          <p class="status"><span class="dot"></span>Live</p>
+          <h3>Moza Maas pre-orders</h3>
+          <p class="who">YO! Sushi and Panku kiosks in Lancashire. Kola's own franchise company.</p>
+          <p><strong>The problem.</strong> Customers could only buy what was on the shelf that day, and offices had no way to order for a team.</p>
+          <p><strong>What we built.</strong> Full menu with photos and allergens, pre-orders for collection, a workplace ordering page, discount codes, card payment up front and a kitchen screen that shows staff what to make.</p>
+          <p class="stack">Static site, Supabase Edge Functions, Stripe</p>
+          <a class="arrow-link" href="https://highstreetstack.com/mozamaas/" rel="noopener" target="_blank">highstreetstack.com/mozamaas</a>
+        </div>
+      </article>
+
+      <article class="card work-card reveal" data-project="vowandverse">
+        <div class="shot"><div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>vowandverse.app</span></div><img src="assets/work/vowandverse.webp" width="1200" height="600" alt="Vow and Verse marriage book site" loading="lazy"></div></div>
+        <div class="info">
+          <p class="status"><span class="dot"></span>Live</p>
+          <h3>Vow and Verse</h3>
+          <p class="who">Personalised marriage books, printed and bound.</p>
+          <p><strong>The problem.</strong> Ordering a one-off printed book usually means emailing a designer back and forth over wording, cover and proofs.</p>
+          <p><strong>What we built.</strong> A site where a couple write their vows, pick the scripture or tradition that guides them, design a cloth cover with patterns, foil and the names on the spine, preview the whole book free, then pay and order the printed copy.</p>
+          <p class="stack">Framer, Stripe</p>
+          <a class="arrow-link" href="https://vowandverse.app/" rel="noopener" target="_blank">vowandverse.app</a>
+        </div>
+      </article>
+
+      <article class="card work-card reveal" data-project="cranecheck">
+        <div class="shot"><div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>highstreetstack.com/cranecheck</span></div><img src="assets/work/cranecheck.webp" width="1200" height="600" alt="CraneCheck crane inspection app" loading="lazy"></div></div>
+        <div class="info">
+          <p class="status"><span class="dot"></span>On trial</p>
+          <h3>CraneCheck</h3>
+          <p class="who">Bennetts Cranes. On trial on a tower crane in Oxford.</p>
+          <p><strong>The problem.</strong> Daily crane inspections and drivers' timesheets were paper forms that had to be signed, collected and typed up.</p>
+          <p><strong>What we built.</strong> A phone app for drivers, defect alerts to the office with photos, timesheets the site agent approves from an email link, and a PDF of every record filed in Drive for inspectors.</p>
+          <p class="stack">Installable web app, Google Apps Script, Sheets, Drive</p>
+          <a class="arrow-link" href="https://highstreetstack.com/cranecheck/tour.html" rel="noopener" target="_blank">Take the five-minute tour</a>
+        </div>
+      </article>
+
+      <article class="card work-card reveal" data-project="realestatewithmo">
+        <div class="shot"><div class="browser"><div class="b-bar"><i></i><i></i><i></i><span>highstreetstack.com/realestatewithmo</span></div><img src="assets/work/realestatewithmo.webp" width="1200" height="600" alt="Real Estate with Mo listings site" loading="lazy"></div></div>
+        <div class="info">
+          <p class="status"><span class="dot"></span>Preview</p>
+          <h3>Real Estate with Mo</h3>
+          <p class="who">Property broker in Lagos. Shortlets, land and homes.</p>
+          <p><strong>The problem.</strong> Every listing, question and booking went through one WhatsApp number.</p>
+          <p><strong>What we built.</strong> Listings with photos and a map, a booking calendar for each shortlet, an admin page where Mo adds properties, and share links: one link with her top pick plus a few alternatives for each client.</p>
+          <p class="stack">Static site, Google Apps Script, Sheets, Drive</p>
+          <a class="arrow-link" href="https://highstreetstack.com/realestatewithmo/" rel="noopener" target="_blank">Preview with sample listings</a>
+        </div>
+      </article>
+
+      <article class="card work-card work-card--wide work-card--phone reveal" data-project="clone">
+        <div class="shot phone-panel grain"><div class="phone-shot"><img src="assets/work/clone.webp" width="390" height="780" alt="Clone Capture on a phone" loading="lazy"></div></div>
+        <div class="info">
+          <p class="status"><span class="dot"></span>Own product</p>
+          <h3>Clone Capture</h3>
+          <p class="who">Full-body scanning in the phone browser.</p>
+          <p><strong>The problem.</strong> AI avatar and virtual try-on tools need clean photos of a person from every angle, and most people can't take them.</p>
+          <p><strong>What we built.</strong> The camera guides you through a 360° turn, checks each angle as it goes and exports a package those tools can read. Nothing leaves the phone.</p>
+          <p class="stack">Installable web app, on-device processing</p>
+          <a class="arrow-link" href="https://highstreetstack.com/clone/" rel="noopener" target="_blank">highstreetstack.com/clone</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Concept pieces. Always carry a .concept-label so nobody mistakes them for client work.
+         For a future redesign of a real business's site, use exactly:
+         <p class="concept-label">Concept redesign — not a client</p> -->
+    <section class="concepts reveal" aria-labelledby="concept-h">
+      <div class="concepts-head">
+        <h3 id="concept-h">Concept builds</h3>
+        <p class="who">Built for local businesses we've pitched. They are not clients. Names left off until they sign; happy to demo either in person.</p>
+      </div>
       <div class="concept-cols">
-        <div><h4>Garage</h4><p>Online MOT and service booking that keeps a bay free for walk-ins, a staff screen for the day's jobs, registration lookup, and photos of old paper records stored against each car.</p></div>
-        <div><h4>Barbers</h4><p>Booking site, a PIN app where each barber sees their own diary and earnings, QR payments for walk-ins, and WhatsApp rebooking that understands "Saturday at 2 with Nathan".</p></div>
+        <article class="concept-card">
+          <p class="concept-label">Concept build — not a client</p>
+          <h4>Garage</h4>
+          <p>Online MOT and service booking that keeps a bay free for walk-ins, a staff screen for the day's jobs, registration lookup, and photos of old paper records stored against each car.</p>
+        </article>
+        <article class="concept-card">
+          <p class="concept-label">Concept build — not a client</p>
+          <h4>Barbers</h4>
+          <p>Booking site, a PIN app where each barber sees their own diary and earnings, QR payments for walk-ins, and WhatsApp rebooking that understands "Saturday at 2 with Nathan".</p>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
+  </div>
+</section>
 
-  <section class="section" id="automation" aria-labelledby="auto-h">
-    <div class="sh"><h2 id="auto-h">AI and automation</h2><p class="note">For the jobs people forget to do</p></div>
-    <div class="split">
-      <div>
-        <p>Small businesses lose money on reminders nobody sent, enquiries nobody answered and numbers nobody looked at. I set up the automation that does those jobs, and add AI where it saves someone real time: reading messages, photos and documents, and turning them into something a person can act on.</p>
-        <ul class="chips"><li>n8n</li><li>Supabase Edge Functions</li><li>Google Apps Script</li><li>Stripe</li><li>WhatsApp links</li><li>Telegram bots</li><li>Claude and Gemini APIs</li><li>Hugging Face models</li></ul>
-      </div>
-      <ul class="jobs">
-        <li>Booking confirmations, next-day reminders and "you're due a visit" messages</li>
-        <li>Free-text requests like "tomorrow after work" turned into a real booking slot</li>
-        <li>Weekly sales and staffing reports pulled from till and rota exports, sent to your phone on Monday morning</li>
-        <li>Photos of forms, receipts and paper records read into a spreadsheet</li>
-        <li>Virtual try-on from a customer photo and a product image</li>
-        <li>Enquiries sorted and a reply drafted for you to check and send</li>
-      </ul>
+<!-- 6. Comparison -->
+<section class="slab grain" aria-labelledby="cmp-h">
+  <div class="container">
+    <div class="head head--dark reveal">
+      <p class="eyebrow eyebrow--dark">Your options</p>
+      <h2 id="cmp-h">Four ways to get it built.</h2>
+      <p class="sub">Our honest view of the typical case. Good agencies and freelancers exist, so ask them the same questions.</p>
     </div>
-  </section>
-
-  <section class="section" id="approach" aria-labelledby="appr-h">
-    <div class="sh"><h2 id="appr-h">Approach</h2><p class="note">The solutions architect part</p></div>
-    <div class="approach">
-      <div class="item"><h3>Start with how you work</h3><p>I map how bookings, payments and paperwork move through the business now. The system follows that, so staff don't have to learn a new way of working.</p></div>
-      <div class="item"><h3>Cheapest stack that does the job</h3><p>Fast static front end, a backend on Supabase or Google Apps Script, Stripe for payments. Most builds run on free tiers.</p><p class="cost">£0 a month plus card fees</p></div>
-      <div class="item"><h3>You own all of it</h3><p>Domain, code, data and accounts are in your name. When we're done I remove my access, in writing, with the GDPR paperwork.</p></div>
-      <div class="item"><h3>Support after launch</h3><p>Changes, new features and a check that everything is still running.</p><p class="cost">Monthly care plan optional</p></div>
+    <div class="cmp-wrap reveal" role="region" aria-label="Comparison table" tabindex="0">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr-only">What you get</span></th>
+            <th scope="col" class="us"><span class="vh">High Street Stack</span></th>
+            <th scope="col"><span class="vh">Big agency</span></th>
+            <th scope="col"><span class="vh">Freelancer</span></th>
+            <th scope="col"><span class="vh">DIY site builder</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">You talk to the person building it</th><td class="us"><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td><td><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m n"><span class="sr-only">No</span></span></td></tr>
+          <tr><th scope="row">A working demo before you decide</th><td class="us"><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td><td><span class="m y"><span class="sr-only">Yes</span></span></td></tr>
+          <tr><th scope="row">Bookings and payments built around how you work</th><td class="us"><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td></tr>
+          <tr><th scope="row">Domain, data and accounts in your name</th><td class="us"><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td></tr>
+          <tr><th scope="row">Price agreed before work starts</th><td class="us"><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td><td><span class="m y"><span class="sr-only">Yes</span></span></td></tr>
+          <tr><th scope="row">You can change prices and small content yourself</th><td class="us"><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td><td><span class="m y"><span class="sr-only">Yes</span></span></td></tr>
+          <tr><th scope="row">Someone else does the building for you</th><td class="us"><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m n"><span class="sr-only">No</span></span></td></tr>
+          <tr><th scope="row">A large team for brand, adverts and video</th><td class="us"><span class="m n"><span class="sr-only">No</span></span></td><td><span class="m y"><span class="sr-only">Yes</span></span></td><td><span class="m n"><span class="sr-only">No</span></span></td><td><span class="m n"><span class="sr-only">No</span></span></td></tr>
+          <tr><th scope="row">Cheapest way to get one simple page up</th><td class="us"><span class="m n"><span class="sr-only">No</span></span></td><td><span class="m n"><span class="sr-only">No</span></span></td><td><span class="m d"><span class="sr-only">Depends</span></span></td><td><span class="m y"><span class="sr-only">Yes</span></span></td></tr>
+        </tbody>
+      </table>
     </div>
-  </section>
+    <p class="cmp-key reveal"><span><span class="m y" aria-hidden="true"></span>Yes</span><span><span class="m d" aria-hidden="true"></span>Depends who you pick</span><span><span class="m n" aria-hidden="true"></span>No</span></p>
+  </div>
+</section>
 
-  <section class="section" id="contact" aria-labelledby="contact-h">
-    <div class="sh"><h2 id="contact-h">Start a project</h2><p class="note">Reply within one working day</p></div>
-    <div class="panel">
+<!-- 7. Process -->
+<section class="sec" id="approach" aria-labelledby="proc-h">
+  <div class="container">
+    <div class="head reveal">
+      <p class="eyebrow">Approach</p>
+      <h2 id="proc-h">From first chat to handover.</h2>
+      <p class="sub">Four steps. You try a working demo before you decide.</p>
+    </div>
+    <ol class="tl">
+      <li class="tl-step reveal">
+        <div class="tl-vis" aria-hidden="true">
+          <div class="ui-card vg"><p class="ui-h">Today <small>call notes</small></p><span class="vg-line"><i></i>Bookings by WhatsApp</span><span class="vg-line"><i></i>Deposits in cash</span><span class="vg-line warn"><i></i>Double bookings on Saturdays</span></div>
+        </div>
+        <div class="tl-text"><span class="tl-no" aria-hidden="true">1</span><h3>A conversation</h3><p>How you take bookings, payments and paperwork today, and where it goes wrong.</p></div>
+      </li>
+      <li class="tl-step reveal">
+        <div class="tl-vis" aria-hidden="true">
+          <div class="browser vg-demo"><div class="b-bar"><i></i><i></i><i></i><span>demo link</span></div><div class="b-body"><span class="vg-badge">Demo</span><strong>Your name. Your prices.</strong><span class="ln w70"></span><span class="ln w50"></span></div></div>
+        </div>
+        <div class="tl-text"><span class="tl-no" aria-hidden="true">2</span><h3>A working demo</h3><p>Built with your prices, photos and opening hours, so you can try it before you decide.</p></div>
+      </li>
+      <li class="tl-step reveal">
+        <div class="tl-vis" aria-hidden="true">
+          <div class="ui-card vg"><p class="ui-h">Build <small>week 2 of 3</small></p><span class="vg-bar"><i></i></span><span class="vg-line done"><i></i>Pages</span><span class="vg-line done"><i></i>Bookings</span><span class="vg-line"><i></i>Payments tested</span></div>
+        </div>
+        <div class="tl-text"><span class="tl-no" aria-hidden="true">3</span><h3>Build and launch</h3><p>Usually two to three weeks for a site with bookings.</p></div>
+      </li>
+      <li class="tl-step reveal">
+        <div class="tl-vis" aria-hidden="true">
+          <div class="ui-card vg"><p class="ui-h">Handover</p><span class="vg-line done"><i></i>Domain in your name</span><span class="vg-line done"><i></i>Data in your accounts</span><span class="vg-line done"><i></i>Access confirmed in writing</span></div>
+        </div>
+        <div class="tl-text"><span class="tl-no" aria-hidden="true">4</span><h3>Handover</h3><p>Your domain, your data, your accounts. On a one-off build we remove our access and confirm it in writing. On the care plan we keep only the access needed to look after it.</p></div>
+      </li>
+    </ol>
+
+    <div class="principles">
+      <div class="card principle reveal"><h3>Start with how you work</h3><p>We map how bookings, payments and paperwork move through the business now. The system follows that, so staff don't have to learn a new way of working.</p></div>
+      <div class="card principle reveal"><h3>Cheapest stack that does the job</h3><p>Fast static front end, a backend on Supabase or Google Apps Script, Stripe for payments. Most builds run on free tiers.</p></div>
+      <div class="card principle reveal"><h3>You own all of it</h3><p>Domain, code, data and accounts are in your name. The GDPR paperwork comes with the handover.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Pricing summary -->
+<section class="sec sec--tint" id="pricing" aria-labelledby="price-h">
+  <div class="container">
+    <div class="head reveal">
+      <p class="eyebrow">Pricing</p>
+      <h2 id="price-h">Two ways to pay for it.</h2>
+      <p class="sub">Pay once and take it away, or pay less up front and have us look after it. The price is agreed in writing before any work starts.</p>
+    </div>
+    <div class="plans">
+      <article class="card plan reveal">
+        <h3>One-off build</h3>
+        <p class="plan-for">We build it, hand it over, and it is yours.</p>
+        <!-- PRICE-TBC -->
+        <p class="price"><small>from</small> £1,500</p>
+        <p class="price-note">One payment for the build. No monthly fee to us.</p>
+        <ul class="ticks">
+          <li>Website built around how you work</li>
+          <li>A working demo before you decide</li>
+          <li>Domain, data and accounts in your name</li>
+          <li>Handover, with our access removed in writing</li>
+        </ul>
+        <a class="cta-btn" href="/pricing/#one-off"><span class="tile" aria-hidden="true"></span>One-off build in detail</a>
+      </article>
+      <article class="plan plan--rec grain reveal">
+        <p class="rec-pill">Recommended</p>
+        <h3>Build + care plan</h3>
+        <p class="plan-for">We build it, host it and keep it right.</p>
+        <p class="price"><span><small>up to</small> £500 <small>to start</small></span> <span><small>then</small> £150 <small>a month</small></span></p>
+        <p class="price-note">Lower cost up front. Changes are part of the plan.</p>
+        <ul class="ticks ticks--dark">
+          <li>Hosting included</li>
+          <li>Fixes and troubleshooting</li>
+          <li>New pages and bigger changes on request</li>
+          <li>Tools to change prices, products and small content yourself</li>
+        </ul>
+        <a class="cta-btn cta-btn--light" href="/pricing/#care-plan"><span class="tile" aria-hidden="true"></span>Care plan in detail</a>
+      </article>
+    </div>
+    <p class="fineprint reveal">Prices shown exclude VAT if applicable. <a class="arrow-link" href="/pricing/">Full pricing and what each plan covers</a></p>
+  </div>
+</section>
+
+<!-- 9. After launch -->
+<section class="sec" aria-labelledby="after-h">
+  <div class="container">
+    <div class="head reveal">
+      <p class="eyebrow">After launch</p>
+      <h2 id="after-h">Change the small things yourself. Send us the rest.</h2>
+      <p class="sub">On the care plan you get simple tools for day-to-day changes, and one person to message for anything bigger.</p>
+    </div>
+    <div class="after">
+      <article class="card after-card reveal">
+        <div class="after-vis grain" aria-hidden="true">
+          <div class="ui-card edit"><p class="ui-h">Prices <small>saved</small></p><span class="edit-row"><b>Skin fade</b><em>£22</em></span><span class="edit-row hot"><b>Cut and beard</b><em>£30</em></span><span class="edit-row"><b>Kids cut</b><em>£14</em></span></div>
+        </div>
+        <h3>You change it yourself</h3>
+        <ul class="ticks">
+          <li>Prices</li>
+          <li>Products, services or menu items</li>
+          <li>Small content, such as opening hours and notices</li>
+        </ul>
+        <p class="after-note">No code, and no waiting for us.</p>
+      </article>
+      <article class="card after-card reveal">
+        <div class="after-vis after-vis--b grain" aria-hidden="true">
+          <div class="ui-card req"><p class="ui-h">Message to Kola</p><p class="bub in">Can we add a page for the new Saturday class?</p><p class="bub out">Yes. You'll get a draft link to check first.</p></div>
+        </div>
+        <h3>You ask us</h3>
+        <ul class="ticks">
+          <li>New pages</li>
+          <li>Bigger changes to how the site looks or works</li>
+          <li>Fixes when something breaks</li>
+          <li>Troubleshooting when something looks wrong</li>
+        </ul>
+        <p class="after-note">Included on the care plan. Quoted per job after a one-off build.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 10. FAQ -->
+<section class="sec sec--tight" id="faq" aria-labelledby="faq-h">
+  <div class="container container--narrow">
+    <div class="head reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-h">Straight answers.</h2>
+    </div>
+    <div class="faq" data-faq>
+      <!-- PRICE-TBC: the one-off "from" figure in the answer below (the FAQ JSON-LD in <head> copies it; rerun scripts/faq-jsonld.mjs) -->
+      <details class="qa"><summary>How much does it cost?</summary><div class="qa-a"><p>There are two plans. A one-off build is from £1,500. Build plus care plan is up to £500 to start, then £150 a month. The exact price depends on what you need, and we agree it in writing before any work starts.</p></div></details>
+      <details class="qa"><summary>How long does it take?</summary><div class="qa-a"><p>Usually two to three weeks for a site with bookings. Bigger systems take longer, and we tell you how long before you commit. You try a working demo first.</p></div></details>
+      <details class="qa"><summary>Who owns the site?</summary><div class="qa-a"><p>You do, on both plans. The domain, the data and the accounts are in your name.</p></div></details>
+      <details class="qa"><summary>What does the monthly plan cover?</summary><div class="qa-a"><p>Hosting, fixes, troubleshooting, and new pages and bigger changes when you ask for them. You also get tools to change prices, products and small content yourself.</p></div></details>
+      <!-- TERMS-TBC: owner to confirm the care plan notice period; legal/ has no terms for build work yet -->
+      <details class="qa"><summary>Can I cancel the monthly plan?</summary><div class="qa-a"><p>Yes. The care plan is paid monthly. The notice period is written in your agreement before you start, so there are no surprises. If you stop, your domain, data and accounts stay in your name.</p></div></details>
+      <details class="qa"><summary>Can I edit things myself?</summary><div class="qa-a"><p>Yes. On the care plan you get tools to change prices, products and small content without calling us. On a one-off build, tell us at the start what you want to change yourself and we include it in the quote.</p></div></details>
+      <details class="qa"><summary>Do you guarantee Google rankings?</summary><div class="qa-a"><p>No. Nobody can honestly promise where Google will place you. What we do commit to is a site that loads fast, works properly on phones, has clear page titles and descriptions for local searches, and is submitted to Google so it can be found.</p></div></details>
+      <details class="qa"><summary>Do your prices include VAT?</summary><div class="qa-a"><p>Prices shown exclude VAT if applicable. Your quote shows the full amount you will pay before you agree to anything.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Closing CTA + contact -->
+<section class="slab slab--cta grain" id="contact" aria-labelledby="contact-h">
+  <div class="container contact">
+    <div class="contact-text reveal">
+      <p class="eyebrow eyebrow--dark"><span class="live" aria-hidden="true"></span>Reply within one working day</p>
+      <h2 id="contact-h">Start a project</h2>
+      <p class="sub">Tell us how you take bookings and payments now. We'll tell you what we'd build, roughly what it costs and how long it takes.</p>
+      <p class="contact-alt">Rather talk? <a href="/call/">Book a 20-minute call</a> and Kola will ring you. Or email <span id="mail">hello@highstreetstack.com</span>.</p>
+    </div>
+    <div class="panel reveal">
       <form id="enquiry" class="form" novalidate>
         <label>Your name<input id="name" name="name" type="text" autocomplete="name" placeholder="Jay Patel" required></label>
         <label>Business<input id="biz" name="biz" type="text" autocomplete="organization" placeholder="Patel Motors, Bletchley"></label>
@@ -187,32 +628,32 @@
         <div class="full"><button type="submit" id="send" class="btn">Send enquiry</button></div>
       </form>
       <p class="form-msg" id="form-msg" hidden></p>
-      <p class="small">Rather talk? <a class="textlink" href="/call/">Book a 20-minute call</a> and I'll ring you. Or email <span id="mail">hello@highstreetstack.com</span>. Replying to an enquiry needs no marketing consent; you'll only hear from me about your project.</p>
+      <p class="small">Replying to an enquiry needs no marketing consent; you'll only hear from us about your project. <a class="textlink" href="/legal/privacy.html">Privacy</a></p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <footer class="foot">
-    <div class="foot-brand">
-      <span>© 2026 High Street Stack</span>
-      <span class="foot-tagline">Built for today. Ready for tomorrow.</span>
+</main>
+
+<footer class="site-foot">
+  <div class="container sf-in">
+    <div class="sf-brand">
+      <p class="sf-name"><img src="assets/logo.png" width="28" height="28" alt=""><strong>High Street Stack</strong></p>
+      <p class="sf-tag">Built for today. Ready for tomorrow.</p>
+      <p>© 2026 High Street Stack · Milton Keynes</p>
     </div>
-    <span>Built on GitHub Pages · <a href="https://github.com/iamkolaaa">github.com/iamkolaaa</a></span>
-  </footer>
-</div>
-<script>
-(function(){
-  var root=document.documentElement,btn=document.getElementById('theme-toggle');
-  function isDark(){var t=root.getAttribute('data-theme');if(t)return t==='dark';return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches}
-  function label(){btn.setAttribute('aria-label',isDark()?'Switch to light theme':'Switch to dark theme')}
-  btn.addEventListener('click',function(){
-    var next=isDark()?'light':'dark';
-    root.setAttribute('data-theme',next);
-    try{localStorage.setItem('hss-theme',next)}catch(e){}
-    label();
-  });
-  label();
-})();
-</script>
+    <nav class="sf-links" aria-label="Footer">
+      <a href="#work">Work</a>
+      <a href="/pricing/">Pricing</a>
+      <a href="/call/">Book a call</a>
+      <a href="/legal/terms.html">Terms of sale</a>
+      <a href="/legal/refunds.html">Refunds</a>
+      <a href="/legal/privacy.html">Privacy</a>
+      <a href="https://github.com/iamkolaaa">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
 <script type="module" src="app.js"></script>
 </body>
 </html>

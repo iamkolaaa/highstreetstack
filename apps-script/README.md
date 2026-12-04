@@ -9,7 +9,7 @@ Runs in Kola's Google account. Visitors never see it. £0.
 3. Deploy → New deployment → type Web app. Execute as: Me. Who has access: Anyone. Deploy.
 4. Authorise when asked. On "Google hasn't verified this app" choose Advanced → Go to project.
 5. Copy the Web app URL (ends in `/exec`).
-6. In `app.js` set `export const ENQUIRY_URL = '<that URL>';` commit and push.
+6. In `lib/config.js` set `export const ENQUIRY_URL = '<that URL>';` commit and push. The home page form (`app.js`) and the call page both read it from there.
 
 ## Test
 

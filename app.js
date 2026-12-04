@@ -1,4 +1,5 @@
 import { isUp } from './lib/board.js';
+import './lib/ui.js';
 
 export { ENQUIRY_URL } from './lib/config.js';
 import { ENQUIRY_URL } from './lib/config.js';
