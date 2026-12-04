@@ -41,11 +41,10 @@ test('enquiry form keeps the fields app.js and the receiver expect', () => {
   assert.match(home, /id="form-msg"/);
 });
 
-test('placeholder price is marked wherever it is shown', () => {
+test('pricing pages carry no TBC markers and state the care plan notice period', () => {
   for (const page of FAQ_PAGES) {
-    const html = read(page).replace(/<script type="application\/ld\+json"[\s\S]*?<\/script>/, '');
-    const shown = (html.match(/£1,500/g) || []).length;
-    const marked = (html.match(/<!-- PRICE-TBC/g) || []).length;
-    assert.equal(marked, shown, `${page}: ${shown} prices, ${marked} PRICE-TBC markers`);
+    const html = read(page);
+    assert.doesNotMatch(html, /TBC/, `${page}: TBC marker left in`);
+    assert.match(html, /cancel any time with 30 days' notice/, `${page}: care plan notice period missing`);
   }
 });
