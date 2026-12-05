@@ -174,7 +174,7 @@ html:not(.js) .fld, html:not(.js) .chooser-form, html:not(.js) .result { display
 .card summary { list-style: none; cursor: pointer; padding: 22px 28px; font-family: var(--display); font-weight: 700; font-size: var(--step-lead); line-height: 1.15; letter-spacing: -0.02em; display: block; transition: padding-left 220ms var(--ease); }
 .card summary::-webkit-details-marker { display: none; }
 .card summary:hover { padding-left: 36px; }
-.card summary::before { content: attr(data-tag); position: absolute; top: -40px; left: calc(var(--i) * 150px); width: 200px; height: 40px; background: var(--c); color: inherit; clip-path: polygon(0 100%, 9% 0, 91% 0, 100% 100%); display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 700; font-size: var(--step-small); letter-spacing: -0.01em; pointer-events: none; }
+.card summary::before { content: attr(data-tag); position: absolute; top: -40px; left: min(calc(var(--i) * 150px), calc(100% - 200px)); width: 200px; height: 40px; background: var(--c); color: inherit; clip-path: polygon(0 100%, 9% 0, 91% 0, 100% 100%); display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 700; font-size: var(--step-small); letter-spacing: -0.01em; pointer-events: none; }
 .card .ans { padding: 0 28px 28px; max-width: 52ch; font-size: var(--step-body); }
 .card[open] summary { padding-bottom: 12px; }
 .card :focus-visible { outline-color: currentColor; }
@@ -297,7 +297,7 @@ html:not(.js) .fld, html:not(.js) .chooser-form, html:not(.js) .result { display
   .cards { margin-inline: calc(var(--m) * -1); }
   .card summary { padding: 18px var(--m); }
   .card .ans { padding: 0 var(--m) 22px; }
-  .card .ans { max-width: none; }
+  .card .ans { max-width: 60ch; }
   .contact-in { padding: 0; }
   .visit { padding: 28px var(--m); }
   .foot { padding-inline: 0; }
@@ -307,3 +307,8 @@ html:not(.js) .fld, html:not(.js) .chooser-form, html:not(.js) .result { display
 .fl { font-family: var(--display); font-weight: 700; letter-spacing: -0.01em; display: block; margin-bottom: 12px; }
 .contact, .moment, .prices-head, .plate { overflow: clip; }
 html { overflow-x: clip; }
+.rec { display: flex; align-items: center; gap: 12px; min-height: 52px; margin-top: 20px; padding: 0 20px; background: var(--surface); color: var(--ink); cursor: pointer; }
+.rec[hidden], .rec-note[hidden] { display: none; }
+.rec input { width: 22px; height: 22px; accent-color: var(--ink); flex: none; }
+.rec-note { margin-top: 10px; font-size: var(--step-small); }
+.rec-note a { text-underline-offset: 3px; }

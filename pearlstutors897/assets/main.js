@@ -31,13 +31,17 @@
       var yr = form.year.value, need = form.need.value, where = form.where.value;
       var key = where === 'unsure' ? 'home' : where;
       var p = PRICE[key];
+      var recOn = key !== 'library';
+      document.getElementById('rec-wrap').hidden = !recOn; document.getElementById('rec-note').hidden = !recOn;
+      var rec = recOn && document.getElementById('rec').checked;
+      var one = p.one + (rec ? 5 : 0), blk = p.block + (rec ? 40 : 0), per = rec ? '£' + ((p.block + 40) / p.n).toFixed(2).replace(/\.00$/, '') : p.per;
       document.getElementById('r-name').textContent = p.name;
-      document.getElementById('r-price').textContent = '£' + p.one + ' a session, or £' + p.block + ' for ' + p.unit + ' (' + p.per + ' each).';
+      document.getElementById('r-price').textContent = '£' + one + ' a session, or £' + blk + ' for ' + p.unit + ' (' + per + ' each)' + (rec ? ', with audio recording.' : '.');
       var lead = where === 'unsure' ? 'If you are not sure, I would start at home. ' : '';
       document.getElementById('r-why').textContent = lead + WHERE[key] + ' ' + NEED[need];
       var yrName = form.year.options[form.year.selectedIndex].text;
       var needName = { catch_up: 'Catch up', confidence: 'Build confidence', exams: 'Exam prep and top grades' }[need];
-      var body = 'Hello,\n\nI would like to book the free 20-minute call.\n\nPupil\'s year: ' + yrName + '\nWhat they need: ' + needName + '\nSuggested option: ' + p.name + '\n\nThank you';
+      var body = 'Hello,\n\nI would like to book the free 20-minute call.\n\nPupil\'s year: ' + yrName + '\nWhat they need: ' + needName + '\nSuggested option: ' + p.name + (rec ? ' with audio recording (parent\'s written consent needed)' : '') + '\n\nThank you';
       document.getElementById('r-btn').href = 'mailto:hello@pearlstutors.co.uk?subject=' + encodeURIComponent('Free 20-minute call: ' + p.name) + '&body=' + encodeURIComponent(body);
       if (animate) { result.classList.remove('pop'); void result.offsetWidth; result.classList.add('pop'); }
     };
