@@ -992,3 +992,6 @@ html[data-theme="light"] .cross .big { margin-top: 32px; }
   html[data-theme="light"] .cross h2 { grid-column: 1 / 7; }
   html[data-theme="light"] .cross .big { margin-top: 30svh; }
 }
+
+/* Music removed: no sound control in the header */
+#mute { display: none !important; }

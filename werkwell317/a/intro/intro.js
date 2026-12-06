@@ -26,6 +26,7 @@
   }
 
   function startMusic() {
+    return; // music removed
     if (!audio) {
       audio = new Audio(audioSrc);
       audio.loop = true;

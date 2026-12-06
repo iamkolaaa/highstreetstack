@@ -1389,3 +1389,6 @@ html.fine .plan:hover { transform: translateY(-4px); border-color: var(--line); 
 html[data-theme="dark"] .plan__btn { background: #33252f; }
 html[data-theme="dark"] .plan__btn:hover { background: #403039; }
 html[data-theme="dark"] .plan--hi .plan__btn { background: var(--ink); }
+
+/* Music removed: no sound control in the header */
+#sound { display: none !important; }
