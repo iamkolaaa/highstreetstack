@@ -98,19 +98,11 @@
     root.innerHTML =
       '<div class="werk-intro__stage">' +
         '<div class="werk-intro__logo-wrap">' + logoMarkup() + '</div>' +
-        '<div class="werk-intro__prompt">' +
-          '<button type="button" class="werk-intro__btn werk-intro__enter" data-act="enter">Enter</button>' +
-        '</div>' +
       '</div>';
     document.documentElement.classList.add('werk-intro-lock');
-    root.addEventListener('click', function (e) {
-      var b = e.target.closest ? e.target.closest('[data-act]') : null;
-      if (!b) return;
-      var a = b.getAttribute('data-act');
-      if (a === 'enter') finish(true, false);
-      else if (a === 'quiet') finish(false, false);
-      else finish(false, true);
-    });
+    // No button: the screen lifts by itself once the wordmark has landed; a tap lets people in sooner.
+    root.addEventListener('click', function () { finish(false, false); });
+    setTimeout(function () { finish(false, false); }, reduced ? 900 : 2700);
     document.addEventListener('keydown', onKey);
   }
 
