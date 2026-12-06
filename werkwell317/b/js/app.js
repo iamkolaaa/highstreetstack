@@ -345,7 +345,7 @@
       '<div class="menu-prices__list">' + C.prices.map(function (p, i) {
         var href = p.id === 'private' ? '#/classes#private' : p.id === 'dropin' ? '#/book' : '#/book?pay=' + p.id;
         return '<a class="mitem rv" style="--d:' + i + '" href="' + href + '"><div class="mitem__row"><b>' + esc(p.name) + '</b><span>' + esc(p.price_label) + '</span></div><p>' + esc(p.detail) + '</p></a>';
-      }).join('') + '<a class="mitem rv" href="#/club"><div class="mitem__row"><b>The Werk Club</b><span>from £44 a month</span></div><p>Two monthly plans. See the club.</p></a></div></div>' +
+      }).join('') + '<a class="mitem rv" href="#/club"><div class="mitem__row"><b>The Werk Club</b><span>£79 a month</span></div><p>Move twice a week. See the club.</p></a><a class="mitem rv" href="#/pricing"><div class="mitem__row"><b>All plans and prices</b><span>&rarr;</span></div><p>Every pass and plan on one page.</p></a></div></div>' +
     '</section>' +
 
     '<section class="band wrap" aria-labelledby="pv-h" id="private">' +
@@ -866,6 +866,56 @@
           '<div class="legal-new"><p class="legal-label">My suggested wording</p>' + legalBlock(sec.suggested) + '</div></div></section>';
       }).join('') + '</div>';
   }
+  /* Plans and pricing: one page, two sets of cards. Prices and wording from her current booking page. */
+  var TICK = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M6 10.4l2.6 2.6L14.2 7.4" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var PLANS = {
+    payg: [
+      { name: 'Single class', price: 13, per: 'per class', btn: 'Book a class', href: '#/book', lab: 'One class',
+        inc: ['Any live class on the timetable', 'Dancehall & Twerk, Wednesdays 6:15pm', 'Pelvic Pilates, Wednesdays 7:15pm', 'Knee pads +£10'] },
+      { name: 'Intro pass', price: 29, per: 'for 3 classes', btn: 'Start here', href: '#/book?pay=intro', tag: 'New here', lab: 'New to WERKWELL? Start here',
+        inc: ['3 classes', 'New clients only', 'One purchase per person', 'Use within 14 days'] },
+      { name: '5 class pass', price: 58, per: 'for 5 classes', btn: 'Buy the pass', href: '#/book?pay=pass5', lab: '£11.60 a class',
+        inc: ['5 classes', 'Save £1.40 a class', 'Use across the timetable', 'Use within 6 weeks'] },
+      { name: '10 class pass', price: 105, per: 'for 10 classes', btn: 'Buy the pass', href: '#/book?pay=pass10', lab: '£10.50 a class',
+        inc: ['10 classes', 'Save £2.50 a class', 'Use across the timetable', 'Use within 12 weeks'] }
+    ],
+    club: [
+      { name: 'The Werk Club', price: 79, per: 'per month', btn: 'Join the club', href: '#/club', tag: 'Members', lab: 'Move twice a week',
+        inc: ['2 classes a week across Dancehall & Twerk, Pelvic Pilates and Bounce & Burn', 'Priority booking', '10% off selected workshops and events', 'Member-only offers', '3-month minimum, then 30 days’ notice'] },
+      { name: 'Private 1:1', price: 70, per: 'per hour', btn: 'Book a session', href: '#/classes#private', lab: 'Just you and Millie',
+        inc: ['1 hour in the studio', 'Times agreed with Millie', 'Knee pads +£10'] }
+    ]
+  };
+  function planCard(p, i) {
+    return '<article class="plan' + (p.tag ? ' plan--hi' : '') + ' rv" style="--d:' + i + '" aria-labelledby="pl-' + esc(p.name.replace(/\W+/g, '')) + '">' +
+      (p.tag ? '<span class="plan__tag">' + esc(p.tag) + '</span>' : '') +
+      '<div class="plan__top"><h2 class="plan__name" id="pl-' + esc(p.name.replace(/\W+/g, '')) + '">' + esc(p.name) + '</h2>' +
+      '<p class="plan__price"><b>£' + p.price + '</b><span>' + esc(p.per) + '</span></p>' +
+      '<a class="plan__btn" href="' + p.href + '">' + esc(p.btn) + '</a></div>' +
+      '<div class="plan__inc"><p class="plan__lab">What’s included</p><p class="plan__sub">' + esc(p.lab) + '</p><ul>' +
+      p.inc.map(function (x) { return '<li>' + TICK + '<span>' + esc(x) + '</span></li>'; }).join('') + '</ul></div></article>';
+  }
+  views.pricing = function () {
+    return '<section class="plans-page" aria-labelledby="plans-h"><header class="plans-head"><h1 id="plans-h" class="rv">Simple, <em>honest</em> prices<br class="plans-br"> for every way you move</h1>' +
+      '<div class="plans-seg rv" style="--d:1" role="tablist" aria-label="Choose a plan type"><i class="plans-seg__thumb" aria-hidden="true"></i>' +
+      '<button type="button" role="tab" aria-selected="true" aria-controls="plans-payg" data-plans="payg">Pay as you go</button>' +
+      '<button type="button" role="tab" aria-selected="false" aria-controls="plans-club" data-plans="club">Membership &amp; 1:1</button></div></header>' +
+      '<div class="plans plans--4" id="plans-payg" role="tabpanel">' + PLANS.payg.map(planCard).join('') + '</div>' +
+      '<div class="plans plans--2" id="plans-club" role="tabpanel" hidden>' + PLANS.club.map(planCard).join('') + '</div>' +
+      '<div class="plans-foot"><p class="plans-proof"><b>5.0</b> on Google from 38 reviews</p>' +
+      '<p>Events are priced on their own: Twerkmas £25, Love to Wine £20. <a class="tlink is-on" href="#/events">See events</a></p></div></section>';
+  };
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-plans]'); if (!b) return;
+    var k = b.getAttribute('data-plans'), seg = b.parentNode;
+    seg.setAttribute('data-on', k);
+    seg.querySelectorAll('[data-plans]').forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+    ['payg', 'club'].forEach(function (id) {
+      var p = document.getElementById('plans-' + id); if (!p) return;
+      p.hidden = id !== k;
+      if (id === k) p.querySelectorAll('.rv').forEach(function (c) { c.classList.add('in', 'is-in'); });
+    });
+  });
   views.privacy = function () { return legalPage('privacy'); };
   views.cookies = function () { return legalPage('cookies'); };
 
@@ -996,7 +1046,7 @@
     (parts[1] || '').split('&').forEach(function (kv) { if (!kv) return; var p = kv.split('='); q[decodeURIComponent(p[0])] = decodeURIComponent(p[1] || ''); });
     return { name: path[0] || 'home', id: path[1], q: q, anchor: anchor };
   }
-  var TITLES = { privacy: 'Privacy policy | WERK WELL Studio', cookies: 'Cookie policy | WERK WELL Studio', home: 'WERK WELL Studio | Women-only twerk and dance fitness, Milton Keynes', classes: 'Classes | WERK WELL Studio', book: 'Book | WERK WELL Studio', club: 'The Werk Club | WERK WELL Studio', events: 'Events | WERK WELL Studio', journal: 'Journal | WERK WELL Studio', about: 'About | WERK WELL Studio', contact: 'Contact | WERK WELL Studio', 'private-hire': 'Private hire | WERK WELL Studio', me: 'Me | WERK WELL Studio', studio: 'Studio | WERK WELL Studio' };
+  var TITLES = { pricing: 'Plans & pricing | WERK WELL Studio', privacy: 'Privacy policy | WERK WELL Studio', cookies: 'Cookie policy | WERK WELL Studio', home: 'WERK WELL Studio | Women-only twerk and dance fitness, Milton Keynes', classes: 'Classes | WERK WELL Studio', book: 'Book | WERK WELL Studio', club: 'The Werk Club | WERK WELL Studio', events: 'Events | WERK WELL Studio', journal: 'Journal | WERK WELL Studio', about: 'About | WERK WELL Studio', contact: 'Contact | WERK WELL Studio', 'private-hire': 'Private hire | WERK WELL Studio', me: 'Me | WERK WELL Studio', studio: 'Studio | WERK WELL Studio' };
   function render(keepScroll) {
     var r = parse(); if (!views[r.name]) r.name = 'home';
     var view = $('#view'), y = window.scrollY;
